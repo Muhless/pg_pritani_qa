@@ -87,23 +87,6 @@
         </button>
     </div>
 
-    {{-- Flash message --}}
-    @if (session('success'))
-        <div role="status" class="mb-4 px-4 py-3 rounded-md bg-paddy-soft text-paddy-dark text-sm">
-            {{ session('success') }}
-        </div>
-    @endif
-    @if (session('warning'))
-        <div role="alert" class="mb-4 px-4 py-3 rounded-md bg-wheat/20 text-ink text-sm">
-            {{ session('warning') }}
-        </div>
-    @endif
-    @if (session('error'))
-        <div role="alert" class="mb-4 px-4 py-3 rounded-md bg-clay/10 text-clay text-sm">
-            {{ session('error') }}
-        </div>
-    @endif
-
     {{-- Filter --}}
     <form method="GET" action="{{ route('milling.index') }}"
         class="mb-4 flex flex-wrap items-end gap-3 bg-card border border-line rounded-lg p-4">

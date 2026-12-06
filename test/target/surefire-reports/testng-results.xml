@@ -1,33 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-06T15:25:28 WIB" name="Pritani E2E" finished-at="2026-12-06T15:25:33 WIB" duration-ms="5516">
+  <suite started-at="2026-12-06T16:17:17 WIB" name="Pritani E2E" finished-at="2026-12-06T16:17:24 WIB" duration-ms="7013">
     <groups>
     </groups>
-    <test started-at="2026-12-06T15:25:28 WIB" name="Login" finished-at="2026-12-06T15:25:33 WIB" duration-ms="5516">
-      <class name="id.pritani.e2e.tests.LoginTest">
-        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:28 WIB" name="bukaBrowser" finished-at="2026-12-06T15:25:28 WIB" duration-ms="540" status="PASS">
+    <test started-at="2026-12-06T16:17:17 WIB" name="Login" finished-at="2026-12-06T16:17:24 WIB" duration-ms="7013">
+      <class name="id.pritani.e2e.tests.FarmerTest">
+        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.FarmerTest@9353778]" started-at="2026-12-06T16:17:17 WIB" name="bukaBrowser" finished-at="2026-12-06T16:17:18 WIB" duration-ms="490" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bukaBrowser -->
-        <test-method signature="loginBerhasil()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:28 WIB" name="loginBerhasil" finished-at="2026-12-06T15:25:30 WIB" duration-ms="1260" status="PASS">
+        <test-method is-config="true" signature="loginAsAdmin()[pri:0, instance:id.pritani.e2e.tests.FarmerTest@9353778]" started-at="2026-12-06T16:17:18 WIB" name="loginAsAdmin" finished-at="2026-12-06T16:17:20 WIB" duration-ms="1610" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- loginBerhasil -->
-        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="tutupBrowser" finished-at="2026-12-06T15:25:30 WIB" duration-ms="74" status="PASS">
+        </test-method> <!-- loginAsAdmin -->
+        <test-method signature="addFarmer()[pri:0, instance:id.pritani.e2e.tests.FarmerTest@9353778]" started-at="2026-12-06T16:17:20 WIB" name="addFarmer" finished-at="2026-12-06T16:17:21 WIB" duration-ms="1019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addFarmer -->
+        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.FarmerTest@9353778]" started-at="2026-12-06T16:17:21 WIB" name="tutupBrowser" finished-at="2026-12-06T16:17:21 WIB" duration-ms="74" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tutupBrowser -->
-        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="bukaBrowser" finished-at="2026-12-06T15:25:30 WIB" duration-ms="200" status="PASS">
+      </class> <!-- id.pritani.e2e.tests.FarmerTest -->
+      <class name="id.pritani.e2e.tests.LoginTest">
+        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:21 WIB" name="bukaBrowser" finished-at="2026-12-06T16:17:21 WIB" duration-ms="193" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bukaBrowser -->
-        <test-method signature="loginGagal()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="loginGagal" finished-at="2026-12-06T15:25:33 WIB" duration-ms="3354" status="PASS">
+        <test-method signature="loginBerhasil()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:21 WIB" name="loginBerhasil" finished-at="2026-12-06T16:17:23 WIB" duration-ms="1719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBerhasil -->
+        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:23 WIB" name="tutupBrowser" finished-at="2026-12-06T16:17:23 WIB" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tutupBrowser -->
+        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:23 WIB" name="bukaBrowser" finished-at="2026-12-06T16:17:23 WIB" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bukaBrowser -->
+        <test-method signature="loginGagal()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:23 WIB" name="loginGagal" finished-at="2026-12-06T16:17:24 WIB" duration-ms="1568" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginGagal -->
-        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:33 WIB" name="tutupBrowser" finished-at="2026-12-06T15:25:33 WIB" duration-ms="67" status="PASS">
+        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@6e171cd7]" started-at="2026-12-06T16:17:24 WIB" name="tutupBrowser" finished-at="2026-12-06T16:17:24 WIB" duration-ms="66" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tutupBrowser -->

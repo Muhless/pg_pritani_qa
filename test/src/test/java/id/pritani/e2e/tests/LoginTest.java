@@ -1,16 +1,16 @@
 package id.pritani.e2e.tests;
 
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import static org.testng.Assert.assertEquals;
+import static org.testng.Assert.assertTrue;
+import org.testng.annotations.Test;
+
 import id.pritani.e2e.base.BaseTest;
 import id.pritani.e2e.config.Config;
 import id.pritani.e2e.pages.LoginPage;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
-import org.testng.annotations.Test;
-
-import java.time.Duration;
-
-import static org.testng.Assert.assertEquals;
-import static org.testng.Assert.assertTrue;
 
 public class LoginTest extends BaseTest {
 
@@ -21,7 +21,7 @@ public class LoginTest extends BaseTest {
 
         assertEquals(login.headerTitle(), "Masuk");
 
-        login.login("admin@pritani.test", "admin123");
+        login.login(Config.ADMIN_EMAIL, Config.ADMIN_PASSWORD);
 
         new WebDriverWait(driver, Duration.ofSeconds(10))
                 .until(ExpectedConditions.urlToBe(Config.BASE_URL + "/"));

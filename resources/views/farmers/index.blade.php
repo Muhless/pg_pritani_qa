@@ -57,18 +57,6 @@
         </button>
     </div>
 
-    {{-- Flash message --}}
-    @if (session('success'))
-        <div role="status" class="mb-4 px-4 py-3 rounded-md bg-paddy-soft text-paddy-dark text-sm">
-            {{ session('success') }}
-        </div>
-    @endif
-    @if (session('error'))
-        <div role="alert" class="mb-4 px-4 py-3 rounded-md bg-clay/10 text-clay text-sm">
-            {{ session('error') }}
-        </div>
-    @endif
-
     {{-- Pencarian --}}
     <form method="GET" action="{{ route('farmers.index') }}"
         class="mb-4 flex items-end gap-3 bg-card border border-line rounded-lg p-4">

@@ -18,6 +18,7 @@
           @include('partials.sidebar')
 
           <main class="flex-1 px-8 py-7">
+               @include('partials.flash')
                @yield('content')
           </main>
      </div>

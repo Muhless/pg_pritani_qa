@@ -15,6 +15,7 @@
         <maven.compiler.release>21</maven.compiler.release>
         <selenium.version>4.52.0</selenium.version>
         <testng.version>7.12.0</testng.version>
+        <skip.db.reset>false</skip.db.reset>
     </properties>
 
     <dependencies>
@@ -33,6 +34,27 @@
 
     <build>
         <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>reset-test-database</id>
+                        <phase>generate-test-resources</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <skip>${skip.db.reset}</skip>
+                            <executable>bash</executable>
+                            <arguments>
+                                <argument>${project.basedir}/reset-db.sh</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
