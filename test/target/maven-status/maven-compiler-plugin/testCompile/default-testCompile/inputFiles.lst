@@ -1,0 +1,7 @@
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/base/BaseTest.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/config/Config.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/BasePage.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/FarmerPage.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/LoginPage.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/FarmerTest.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/LoginTest.java

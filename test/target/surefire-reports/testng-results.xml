@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-06T15:25:28 WIB" name="Pritani E2E" finished-at="2026-12-06T15:25:33 WIB" duration-ms="5516">
+    <groups>
+    </groups>
+    <test started-at="2026-12-06T15:25:28 WIB" name="Login" finished-at="2026-12-06T15:25:33 WIB" duration-ms="5516">
+      <class name="id.pritani.e2e.tests.LoginTest">
+        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:28 WIB" name="bukaBrowser" finished-at="2026-12-06T15:25:28 WIB" duration-ms="540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bukaBrowser -->
+        <test-method signature="loginBerhasil()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:28 WIB" name="loginBerhasil" finished-at="2026-12-06T15:25:30 WIB" duration-ms="1260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBerhasil -->
+        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="tutupBrowser" finished-at="2026-12-06T15:25:30 WIB" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tutupBrowser -->
+        <test-method is-config="true" signature="bukaBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="bukaBrowser" finished-at="2026-12-06T15:25:30 WIB" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bukaBrowser -->
+        <test-method signature="loginGagal()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:30 WIB" name="loginGagal" finished-at="2026-12-06T15:25:33 WIB" duration-ms="3354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginGagal -->
+        <test-method is-config="true" signature="tutupBrowser()[pri:0, instance:id.pritani.e2e.tests.LoginTest@7e0b85f9]" started-at="2026-12-06T15:25:33 WIB" name="tutupBrowser" finished-at="2026-12-06T15:25:33 WIB" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tutupBrowser -->
+      </class> <!-- id.pritani.e2e.tests.LoginTest -->
+    </test> <!-- Login -->
+  </suite> <!-- Pritani E2E -->
+</testng-results>
