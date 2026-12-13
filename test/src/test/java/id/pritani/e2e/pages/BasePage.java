@@ -4,6 +4,7 @@ import id.pritani.e2e.config.Config;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.Select;
 
 public abstract class BasePage {
 
@@ -29,7 +30,17 @@ public abstract class BasePage {
         find(locator).sendKeys(value);
     }
 
+    protected void replace(By locator, String value) {
+        var element = find(locator);
+        element.clear();
+        element.sendKeys(value);
+    }
+
     protected String text(By locator) {
         return find(locator).getText().trim();
+    }
+
+    protected void select(By locator, String value) {
+        new Select(find(locator)).selectByValue(value);
     }
 }

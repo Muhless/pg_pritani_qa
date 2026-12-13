@@ -38,10 +38,6 @@ public class FarmerPage extends BasePage {
         return text(title);
     }
 
-    /**
-     * Opens the "Tambah Petani" modal. Retries the click because the button is wired
-     * through Alpine.js, which may not have booted yet on the first attempt.
-     */
     public FarmerPage openAddForm() {
         new WebDriverWait(driver, Duration.ofSeconds(10)).until(d -> {
             if (d.findElement(modal).isDisplayed()) {
