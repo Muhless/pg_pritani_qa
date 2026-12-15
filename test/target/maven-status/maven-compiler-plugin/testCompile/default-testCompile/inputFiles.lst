@@ -3,7 +3,9 @@
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/BasePage.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/CustomerPage.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/FarmerPage.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/ItemTypePage.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/pages/LoginPage.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/CustomerTest.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/FarmerTest.java
+/home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/ItemTypeTest.java
 /home/muhless/Coding/backend/pg_pritani/test/src/test/java/id/pritani/e2e/tests/LoginTest.java

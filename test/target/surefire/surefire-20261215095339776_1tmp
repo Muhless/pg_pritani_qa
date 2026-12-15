@@ -1,5 +1,5 @@
 #surefire
-#Sun Dec 13 15:59:26 WIB 2026
+#Tue Dec 15 09:53:39 WIB 2026
 childDelegation=false
 classPathUrl.0=/home/muhless/Coding/backend/pg_pritani/test/target/test-classes
 classPathUrl.1=/home/muhless/Coding/backend/pg_pritani/test/target/classes
@@ -52,7 +52,7 @@ isTrimStackTrace=false
 mainCliOptions0=LOGGING_LEVEL_ERROR
 mainCliOptions1=LOGGING_LEVEL_WARN
 mainCliOptions2=LOGGING_LEVEL_INFO
-pluginPid=64561
+pluginPid=70704
 preferTestsFromInStream=false
 providerConfiguration=org.apache.maven.surefire.testng.TestNGProvider
 reportsDirectory=/home/muhless/Coding/backend/pg_pritani/test/target/surefire-reports
@@ -72,7 +72,8 @@ systemExitTimeout=30
 tc.0=id.pritani.e2e.base.BaseTest
 tc.1=id.pritani.e2e.tests.CustomerTest
 tc.2=id.pritani.e2e.tests.FarmerTest
-tc.3=id.pritani.e2e.tests.LoginTest
+tc.3=id.pritani.e2e.tests.ItemTypeTest
+tc.4=id.pritani.e2e.tests.LoginTest
 testFwJarVersion=7.12.0
 testSuiteDefinitionTestSourceDirectory=/home/muhless/Coding/backend/pg_pritani/test/src/test/java
 testSuiteXmlFiles0=/home/muhless/Coding/backend/pg_pritani/test/testng.xml

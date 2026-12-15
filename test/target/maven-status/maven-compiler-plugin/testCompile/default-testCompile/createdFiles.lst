@@ -1,9 +1,13 @@
+id/pritani/e2e/tests/FarmerTest.class
+id/pritani/e2e/base/BaseTest.class
+id/pritani/e2e/pages/LoginPage.class
+id/pritani/e2e/base/BaseTest$CachedBrowser.class
+id/pritani/e2e/tests/ItemTypeTest.class
 id/pritani/e2e/tests/LoginTest.class
 id/pritani/e2e/tests/CustomerTest.class
 id/pritani/e2e/pages/CustomerPage.class
-id/pritani/e2e/tests/FarmerTest.class
 id/pritani/e2e/pages/BasePage.class
-id/pritani/e2e/base/BaseTest.class
 id/pritani/e2e/config/Config.class
-id/pritani/e2e/pages/LoginPage.class
+id/pritani/e2e/pages/ItemTypePage.class
 id/pritani/e2e/pages/FarmerPage.class
+id/pritani/e2e/base/BaseTest$VersionedPath.class
